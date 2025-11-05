@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>validation form</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+
+</head>
+<body>
+    <main id="main">
+        <div class="title">
+             <h1>validation form </h1>
+        </div>
+        <form id="contactform" action="https://formsubmit.co/samarredaomar88@gmail.com">
+            <div class="name">
+                <div class="form-control">
+                    <label for="firstname"> first name : </label>
+                    <input type="text" name="firstname " value="" id="firstname" placeholder="enter your first name"> <br> 
+                    <span></span>
+                </div>
+                <div class="form-control">
+                   <label for="lastname"> last name : </label>
+                   <input type="text" name="lastname" value="" id="lastname" placeholder="enter your last name" > <br>
+                   <span></span>
+                </div>
+            </div>
+            <div class="form-control">
+                <label for="fullName"> Full Name : </label>
+                <input type="text" name="fullName" id="fullName" value="" placeholder="Enter your name...">
+                <span></span>
+            </div>
+            <div class="form-control">
+                <label for="Email"> Email : </label>
+                <input type="text" name="Email" id="Email" value="" placeholder="Enter your email...">
+                <span></span>
+            </div>
+            <div class="pass-conf">
+                 <div class="form-control">
+                    <label for="password">Password : </label>
+                    <input type="password" name="password" id="password" value="" placeholder="Enter your password...">
+                    <span></span>
+                </div>
+                <div class="form-control">
+                    <label for="confirm"> Confirm Password : </label>
+                    <input type="password" name="Confirm-Password" value=""  placeholder="confirm your password" id="confirm">
+                    <span></span>
+                </div>
+            </div>
+            <div class="form-control">
+                <label for="phone"> Phone : </label>
+                <input type="number" name="phone" id="phone" value="" placeholder="Enter your phone...">
+                <span></span>
+            </div>
+            <div class="form-control">
+                <div class="select">
+                    <label> Birth Date : </label>
+                    <select name="years" id="year"></select>
+                    <select name="months" id="month"></select>
+                    <select name="days" id="day"></select>
+                    <span id="selectspan"></span>
+                </div> 
+            </div>
+            <button type="submit" class="btn-submit"> sign up </button>
+        </form>
+        
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
